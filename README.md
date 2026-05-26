@@ -1,11 +1,11 @@
 # My First PR
 
-This is a practise repository for learning how to use GitHub.
+This is a practice repository for learning how to use GitHub.
 
 ## What is a Pull Request?
 
 A pull request (PR) is a way to propose changes to a codebase.
-You create a branche, make your changes, and then open a PR to merge them into the main branche.
+You create a branch, make your changes, and then open a PR to merge them into the main branch.
 
 ## Steps to create your first PR
 
